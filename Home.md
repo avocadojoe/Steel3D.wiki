@@ -70,3 +70,39 @@ game.run(new DisplayMode(1080,720));
 
 }`
 
+add a variable  `public Graphics graphics` import net.steel3d.graphics.Graphics (not java.awt.Graphics)
+initilize variable inside init method
+`package com.example.stuff;
+
+import net.steel3d.graphics.Graphics;
+
+public class WhateverYouWant extends Game{
+        
+        public Graphics graphics;
+
+	public WhateverYouWant(String title, String version) {
+		super(title, version);
+	}
+
+	public void update(int delta) {
+		
+	}
+
+	public void render() {
+		
+	}
+
+	public void renderUI() {
+		
+	}
+
+	public void init() {
+	graphics = new Graphics();
+	}
+
+public static void main(String[]args){
+ WhateverYouWant game = new WhateverYouWant("WhateverYouWantYourGamesNameToBe","YourGameVersion");
+game.run(new DisplayMode(1080,720));
+}
+
+}`
