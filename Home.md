@@ -106,3 +106,5 @@ game.run(new DisplayMode(1080,720));
 }
 
 }`
+
+play around with the graphics methods inside render() method
