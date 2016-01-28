@@ -9,7 +9,7 @@ Create a java class and make it extend `net.steel3d.core.Game`. it should look s
 package com.example.stuff;
 
 import net.steel3d.core.Game;
-``
+
 public class WhateverYouWant extends Game{
 
 	public WhateverYouWant(String title, String version) {
