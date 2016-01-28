@@ -3,9 +3,15 @@ Welcome to the Steel3D wiki!
 ## Setting up Your class
 
 Create a java class and make it extend `net.steel3d.core.Game`. it should look something like this
+
+
+`
 package com.example.stuff;
 
-`public class WhateverYouWant extends Game{
+import net.steel3d.core.Game;
+``
+public class WhateverYouWant extends Game{
+
 	public WhateverYouWant(String title, String version) {
 		super(title, version);
 	}
