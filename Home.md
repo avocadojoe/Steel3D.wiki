@@ -3,9 +3,9 @@ Welcome to the Steel3D wiki!
 ## Setting up Your class
 
 Create a java class and make it extend `net.steel3d.core.Game`. it should look something like this
-`package com.example.stuff;
+package com.example.stuff;
 
-public class WhateverYouWant extends Game{
+`public class WhateverYouWant extends Game{
 	public WhateverYouWant(String title, String version) {
 		super(title, version);
 	}
@@ -25,7 +25,8 @@ public class WhateverYouWant extends Game{
 	public void init() {
 		
 	}
-}`
+}
+`
 
 then add your main method.
 create a new a instance of your game inside your class and call the run() method with the wanted window size
